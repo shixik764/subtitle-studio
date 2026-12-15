@@ -155,5 +155,6 @@ Free, local, no-account tool for Russian streamers: live **RU→EN speech subtit
 [MIT](LICENSE) — делай что хочешь, указывай авторство.
 Автор: [shixxxyy](https://twitch.tv/shixxxyy)
 
-Поддержать автора:  
+## 💸Поддержать автора:  
 
+[![Поддержать на DonationAlerts](docs/donate.png)](https://donationalerts.com)
