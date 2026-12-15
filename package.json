@@ -1,0 +1,15 @@
+{
+  "name": "subtitle-studio",
+  "version": "1.0.0",
+  "description": "Live RU→EN subtitles & Twitch chat translation overlays for OBS. Free, local, no accounts.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["obs", "twitch", "subtitles", "translation", "streamer", "overlay", "7tv", "bttv", "ffz", "russian", "english"],
+  "author": "shixxxyy",
+  "license": "MIT"
+}
