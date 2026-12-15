@@ -157,7 +157,7 @@ Free, local, no-account tool for Russian streamers: live **RU→EN speech subtit
 
 ## 💸Поддержать автора:  
 
-<a href="[https://donationalerts.com](https://www.donationalerts.com/r/shixxxy)">
+<a href="https://www.donationalerts.com/r/shixxxy">
   <img src="docs/donate.png" alt="Поддержать на DonationAlerts" width="220">
 </a>
 
