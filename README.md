@@ -159,3 +159,5 @@ Free, local, no-account tool for Russian streamers: live **RU→EN speech subtit
 
 [![Поддержать на DonationAlerts](https://shields.io)](https://www.donationalerts.com/r/shixxxy)
 
+[![DonationAlerts](https://shields.io)](https://www.donationalerts.com/r/shixxxy)
+
