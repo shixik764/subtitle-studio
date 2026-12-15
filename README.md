@@ -157,4 +157,5 @@ Free, local, no-account tool for Russian streamers: live **RU→EN speech subtit
 
 Поддержать автора:  
 
-[![ДОНАТ]([https://shields.io](https://png.klev.club/uploads/posts/2024-05/png-klev-club-2sf2-p-tvich-donat-png-5.png))]([https://example.com](https://www.donationalerts.com/r/shixxxy))
+[![Поддержать на DonationAlerts](https://shields.io)](https://www.donationalerts.com/r/shixxxy)
+
